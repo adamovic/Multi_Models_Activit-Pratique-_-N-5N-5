@@ -1,0 +1,23 @@
+[project]
+name = "multi-agent-actv-5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.16.1",
+    "duckduckgo-search>=8.1.1",
+    "fastapi>=0.165.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-experimental>=0.4.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "mcp>=2.3.0",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+    "tavily-python>=0.8.5",
+    "uvicorn>=0.54.0",
+]
