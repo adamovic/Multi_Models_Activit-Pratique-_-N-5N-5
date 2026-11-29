@@ -1,5 +1,7 @@
 # Projet Multi-Agents & Agentic AI : LangChain, LangGraph & MCP
 
+[Télécharger le compte rendu d’exécution de l’activité 5 (PDF)](./Compte-rendu-execution-activite-5.pdf)
+
 Ce dépôt regroupe l'implémentation complète des 4 parties du projet d'IA Agentique :
 
 1. **Partie A — LangChain** : Agent simple, gestion de la mémoire, outils personnalisés et prédéfinis (DuckDuckGo, Tavily, PythonREPLTool), middlewares (dynamic_model, dynamic_prompt, tool_error_handling, GuardRails, Human In The Loop) et chatbot RAG Agentique.
